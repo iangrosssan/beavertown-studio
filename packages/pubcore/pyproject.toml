@@ -1,0 +1,11 @@
+[project]
+name = "pubcore"
+version = "0.1.0"
+description = "App-agnostic social publishing contract, provider connections and connectors"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["pydantic>=2.7", "httpx>=0.27", "pillow>=10.0"]
+
+[build-system]
+requires = ["uv_build>=0.7,<0.13"]
+build-backend = "uv_build"

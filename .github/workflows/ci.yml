@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install (base deps only; the GPU/UI extras aren't needed by the tests)
+        run: uv sync --frozen
+
+      - name: Byte-compile app sources
+        # catches syntax errors in UI code the tests don't import
+        run: uv run --frozen python -m compileall -q ui pipeline utils packages/pubcore/src
+
+      - name: Tests
+        run: uv run --frozen pytest -q

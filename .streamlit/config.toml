@@ -1,0 +1,5 @@
+[server]
+# The watcher walks every imported module; transformers' lazy submodules then try to
+# import torchvision (not installed) and flood the log. ui/app.py already reloads the
+# local modules on every rerun, so press "Rerun" (R) after editing code.
+fileWatcherType = "none"

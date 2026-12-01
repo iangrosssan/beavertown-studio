@@ -1,0 +1,39 @@
+[project]
+name = "socialnetwork2"
+version = "2.0.0"
+description = "SocialNetwork_2: agentic multimedia social media publisher"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  "pubcore",
+  "pydantic>=2.7",
+  "pillow>=10.0",
+  "ollama>=0.3",
+  "jinja2>=3.1",
+  "httpx>=0.27",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+ui  = ["streamlit>=1.38"]
+gen = ["torch", "diffusers>=0.30", "transformers", "accelerate", "sentencepiece"]
+asr = ["faster-whisper>=1.0"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "respx>=0.21",
+]
+
+[tool.uv]
+package = false              # the app is run from source, not built
+
+[tool.uv.workspace]
+members = ["packages/pubcore"]
+
+[tool.uv.sources]
+pubcore = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]          # app packages (pipeline, ui, utils) run from source

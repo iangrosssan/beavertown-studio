@@ -1,0 +1,17 @@
+{
+  "instagram": {
+    "width": 1080,
+    "height": 1080,
+    "languages": ["en", "es"]
+  },
+  "facebook": {
+    "width": 1200,
+    "height": 630,
+    "languages": ["en", "es"]
+  },
+  "linkedin": {
+    "width": 1200,
+    "height": 627,
+    "languages": ["en"]
+  }
+}

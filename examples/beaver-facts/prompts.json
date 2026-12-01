@@ -1,0 +1,12 @@
+{
+  "content": {
+    "intent_prompt": "datos curiosos sobre castores",
+    "negative_prompt": "Do not use emojis. Do not use hashtags in the main text.",
+    "max_caption_length": 450
+  },
+  "hashtags": {
+    "intent_prompt": "beavers are cool",
+    "negative_prompt": "do not use spam tags like #followforfollow",
+    "max_hashtags": 7
+  }
+}

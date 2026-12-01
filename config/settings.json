@@ -1,0 +1,23 @@
+{
+  "ollama": {
+    "url": "http://localhost:11434",
+    "content_model": "gemma4:e4b",
+    "hashtag_model": "gemma4:e4b",
+    "timeout": 120,
+    "retries": 2,
+    "retry_delay": 5
+  },
+  "paths": {
+    "fonts_dir": "fonts",
+    "output_dir": "output",
+    "prompts_dir": "config/prompts",
+    "templates_dir": "config/templates",
+    "errors_dir": "output/_errors"
+  },
+  "text_overlay": {
+    "headline_font": "Fraunces-VariableFont.ttf",
+    "headline_size": 64,
+    "position": "center",
+    "line_spacing": 12
+  }
+}

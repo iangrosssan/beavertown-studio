@@ -1,0 +1,24 @@
+{
+  "phase": 2,
+  "status": "complete",
+  "bg_traits": {
+    "sd_prompt": "colored ink sketch of a beaver on top of a rock in the middle of a river, loose hand-drawn lines, colored pencil shading, sketchbook, vibrant saturated colors, rich color palette, dramatic lighting, strong contrast, deep shadows, high quality",
+    "negative_prompt": "photo, 3d render, smooth gradients, glossy, muted, grayscale, washed out, flat lighting, low contrast, text, watermark, signature, logo, letters, UI elements, frame, border, low quality, blurry, deformed, jpeg artifacts",
+    "seed": 1234,
+    "spec": {
+      "subject": "a beaver on top of a rock in the middle of a river",
+      "style": "sketch",
+      "mood": "dramatic",
+      "palette": "vibrant",
+      "detail": "balanced",
+      "palette_lock": false,
+      "seed": 1234
+    },
+    "manual_prompt": false,
+    "square_crop": {
+      "x": 0.07177700790455965,
+      "y": 0.0,
+      "s": 1.0
+    }
+  }
+}

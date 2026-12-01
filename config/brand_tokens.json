@@ -1,0 +1,41 @@
+{
+  "colors": {
+    "ink": "#14181C",
+    "river_blue": "#1F4E5F",
+    "bark_brown": "#6B4226",
+    "amber": "#E0A040",
+    "moss": "#6B7F4E",
+    "white": "#FFFFFF",
+    "cream": "#F5EFE3"
+  },
+  "semantic_colors": {
+    "tertiary": "#E0A040",
+    "on_surface": "#FFFFFF",
+    "secondary": "#1F4E5F",
+    "outline_variant": "#6B7F4E",
+    "surface_container": "#14181C"
+  },
+  "fonts": {
+    "display": "/usr/share/fonts/truetype/crosextra/Caladea-Bold.ttf",
+    "body": "/usr/share/fonts/truetype/crosextra/Carlito-Regular.ttf",
+    "mono": "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf"
+  },
+  "modes": {
+    "river": {
+      "bg": "ink",
+      "headline": "white",
+      "accent": "amber",
+      "brand_mark": "white",
+      "brand_mark_opacity": 0.45,
+      "grid_opacity": 0.06
+    },
+    "meadow": {
+      "bg": "cream",
+      "headline": "ink",
+      "accent": "bark_brown",
+      "brand_mark": "ink",
+      "brand_mark_opacity": 0.6,
+      "grid_opacity": 0.0
+    }
+  }
+}

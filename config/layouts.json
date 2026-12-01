@@ -1,0 +1,65 @@
+{
+  "linkedin": {
+    "headline": {
+      "x": 0.08,
+      "y": 0.3,
+      "align": "left",
+      "size": 56,
+      "max_width_pct": 0.58
+    },
+    "subline": {
+      "x": 0.08,
+      "y": 0.72,
+      "align": "left",
+      "size": 18
+    },
+    "brand": {
+      "x": 0.93,
+      "y": 0.88,
+      "align": "right",
+      "size": 13
+    }
+  },
+  "instagram": {
+    "headline": {
+      "x": 0.09,
+      "y": 0.25,
+      "align": "left",
+      "size": 72,
+      "max_width_pct": 0.8
+    },
+    "subline": {
+      "x": 0.09,
+      "y": 0.75,
+      "align": "left",
+      "size": 20
+    },
+    "brand": {
+      "x": 0.93,
+      "y": 0.92,
+      "align": "right",
+      "size": 14
+    }
+  },
+  "facebook": {
+    "headline": {
+      "x": 0.08,
+      "y": 0.28,
+      "align": "left",
+      "size": 64,
+      "max_width_pct": 0.58
+    },
+    "subline": {
+      "x": 0.08,
+      "y": 0.72,
+      "align": "left",
+      "size": 18
+    },
+    "brand": {
+      "x": 0.93,
+      "y": 0.88,
+      "align": "right",
+      "size": 14
+    }
+  }
+}
