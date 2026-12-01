@@ -1,4 +1,4 @@
-"""SocialNetwork Pipeline Orchestrator.
+"""Beavertown Studio pipeline orchestrator (command line).
 
 Usage: python main.py "How do beavers build dams?" [--dry-run] [--verbose]
 

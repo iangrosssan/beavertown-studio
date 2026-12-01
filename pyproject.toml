@@ -1,7 +1,7 @@
 [project]
-name = "socialnetwork2"
-version = "2.0.0"
-description = "SocialNetwork_2: agentic multimedia social media publisher"
+name = "beavertown-studio"
+version = "1.0.0"
+description = "Local-first social media creator studio (demo brand: Beavertown)"
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [

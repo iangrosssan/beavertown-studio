@@ -1,4 +1,4 @@
-"""Prompt Manager for SocialNetwork Pipeline.
+"""Prompt Manager for the Beavertown Studio pipeline.
 
 Loads active prompt templates from prompts/active/ and falls back to
 prompts/defaults/. Provides interpolation helpers so the pipeline can

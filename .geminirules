@@ -6,5 +6,5 @@ In a previous session, an agent (Kimi) violated the primary directive by dumping
 
 ## MANDATORY RULES
 1. **NO SANDBOXING**: NEVER write code updates, scratchpad files, or alternative scripts to the `.agents/swarm_chat/` directories or any isolated chat/sandbox directory. 
-2. **DIRECT INTEGRATION**: All codebase modifications MUST be made directly to the actual source files in the primary project directories (`SocialNetwork_/pipeline/`, `SocialNetwork_/ui/`, etc.).
+2. **DIRECT INTEGRATION**: All codebase modifications MUST be made directly to the actual source files in the primary project directories (`pipeline/`, `ui/`, `packages/pubcore/`, etc.).
 3. **COMPLETE THE WIRING**: Do not leave integrations incomplete. If you create a new manager, class, or UI, you MUST refactor the existing active pipeline to use it. Do not just drop files into a folder and leave the wiring to the user.

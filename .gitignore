@@ -33,7 +33,7 @@ Thumbs.db
 # Agent chat sandboxes
 .agents/swarm_chat/
 
-# SocialNetwork_2 runtime + secrets
+# Runtime files + secrets
 .env
 *.env
 !*.env.example

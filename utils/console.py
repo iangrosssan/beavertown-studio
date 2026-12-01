@@ -1,4 +1,4 @@
-"""Colored, structured console logging for the SocialNetwork pipeline.
+"""Colored, structured console logging for the Beavertown Studio pipeline.
 
 Provides ANSI-colored output with clean step headers and reduced noise.
 """
